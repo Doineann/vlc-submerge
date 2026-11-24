@@ -1,18 +1,39 @@
 # SubMerge
 
+<p align="center">
+  <img src="images/Logo.png" width="180" alt="SubMerge logo" />
+</p>
+
 A **VLC 3** Lua extension that merges two external `.srt` subtitle files into one dual-language track. The primary language appears at the bottom in standard text, and the secondary language appears above it in yellow. The merged subtitle will be loaded and activated automatically.
+
+## Gallery
+
+<table role="presentation" align="center">
+  <tr>
+    <td align="center"><a href="images/00-screenshot-files-before.png"><img src="images/00-screenshot-files-before.png" width="220" alt="Matching .srt files" /></a></td>
+    <td align="center"><a href="images/01-screenshot-submerge.png"><img src="images/01-screenshot-submerge.png" width="220" alt="SubMerge dialog" /></a></td>
+    <td align="center"><a href="images/02-screenshot-subs.png"><img src="images/02-screenshot-subs.png" width="220" alt="Dual-language subtitles during playback" /></a></td>
+    <td align="center"><a href="images/03-screenshot-files-after.png"><img src="images/03-screenshot-files-after.png" width="220" alt="Merged file saved" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Matching `.srt` files</em></td>
+    <td align="center"><em>SubMerge dialog</em></td>
+    <td align="center"><em>Dual-language subtitles<br>during playback</em></td>
+    <td align="center"><em>Merged file saved</em></td>
+  </tr>
+</table>
 
 ## Usage
 
 The plugin expects the filename of the subtitles to be the same as the video, for example:
 
-`<videoname>.<any-video-extension>`
-`<videoname>.<first-language>.srt`
-`<videoname>.<second-language>.srt`
+`<videoname>.<any-video-extension>`<br>
+`<videoname>.<first-language>.srt`<br>
+`<videoname>.<second-language>.srt`<br>
 
 Then:
 
-1. Open a local video in VLC.
+1. Open the video in VLC.
 2. Go to **View → SubMerge**.
 3. Select your **First language** (primary) and **Second language** (yellow).
 4. Click **Merge and load**.
@@ -22,7 +43,7 @@ SubMerge saves `<video-name>.<first-language>-<second-language>.srt` next to you
 - **Existing files:** Prompts you to **Overwrite** or **Skip** if the merged file already exists.
 - **Rescanning:** Click **Refresh** if you add or rename subtitle files while VLC is open.
 
-SubMerge scans the video's folder as well as `Subs`, `Subtitles`, `Subtitle`, and `Sub` subfolders. (NOTE: not extensively tested)
+SubMerge scans the video's folder as well as `Subs`, `Subtitles`, `Subtitle`, and `Sub` subfolders.
 
 ## Requirements
 
